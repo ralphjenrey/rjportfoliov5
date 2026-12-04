@@ -66,7 +66,7 @@ export function projectGraph(p: Project) {
         keywords: p.stack.join(', '),
         author: { '@id': personId },
         creator: { '@id': personId },
-        sourceOrganization: { '@type': 'Organization', name: p.client },
+        ...(p.client === 'Personal project' ? {} : { sourceOrganization: { '@type': 'Organization', name: p.client } }),
         isPartOf: { '@id': websiteId },
         inLanguage: 'en',
       },

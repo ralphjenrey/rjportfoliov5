@@ -53,7 +53,7 @@ export default function WorkIndex() {
                 <span className="list-body">
                   <strong>{p.title}</strong>
                   <span>{p.summary}</span>
-                  <span>{p.client} · {p.period}</span>
+                  <span>{p.period ? `${p.client} · ${p.period}` : p.client}</span>
                 </span>
                 <Icon name="chevron-right" className="i chev" />
               </Link>

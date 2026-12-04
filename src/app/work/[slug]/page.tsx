@@ -54,7 +54,7 @@ export default async function ProjectPage({ params }: Props) {
 
       <dl className="facts glass">
         <div><dt>Client</dt><dd>{p.client}</dd></div>
-        <div><dt>When</dt><dd>{p.period}</dd></div>
+        {p.period && <div><dt>When</dt><dd>{p.period}</dd></div>}
         {role && <div><dt>Role</dt><dd>{role.title}</dd></div>}
       </dl>
 

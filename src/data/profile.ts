@@ -42,6 +42,7 @@ export type Project = {
   title: string
   kind: string
   client: string
+  /** Leave empty to hide the dates. */
   period: string
   summary: string
   /** Meta description: aim for ~150–160 characters. */
@@ -179,6 +180,28 @@ export const projects: Project[] = [
     ],
     stack: ['AWS Rekognition', 'Biometrics', 'Camera integration', 'AngularJS', '.NET'],
     keywords: ['ai', 'aws', 'rekognition', 'facial recognition', 'face recognition', 'biometric', 'biometrics', 'camera', 'calcmenu', 'computer vision', 'angular', '.net', 'attendance'],
+  },
+  {
+    slug: 'password-manager',
+    title: 'Password manager',
+    kind: 'Secure web app',
+    client: 'Personal project',
+    period: '',
+    summary:
+      'A Next.js and Supabase password manager with a 6-digit PIN as a second factor, Row Level Security and encrypted entries.',
+    description:
+      'Case study: a password manager built with Next.js and Supabase, with PIN two-factor authentication, bcrypt-hashed PINs, Row Level Security and encryption.',
+    overview:
+      'A password manager for keeping logins organized by company or group. Users sign in with Supabase Auth (email or Google), then confirm with a 6-digit PIN before they can see anything. Each user can only reach their own data, and secrets stay on the server.',
+    outcomes: [
+      'Added a 6-digit PIN as a second factor after sign-in, hashed with bcrypt and backed by a signed PIN cookie',
+      'Protected every table with Row Level Security, so users can only read and write their own groups, entries and PIN',
+      'Stored password entries encrypted, with the encryption key kept server-side only',
+      'Organized logins by company or group, with search, filters, copy to clipboard and show/hide',
+      'Supported email and Google sign-in through Supabase Auth, keeping the Google client secret out of the app',
+    ],
+    stack: ['Next.js', 'Supabase', 'Supabase Auth', 'Row Level Security', 'bcrypt', 'Google OAuth', 'Vercel'],
+    keywords: ['password', 'password manager', 'security', '2fa', 'two-factor', 'pin', 'encryption', 'bcrypt', 'supabase', 'rls', 'next.js', 'nextjs', 'auth', 'oauth', 'google'],
   },
 ]
 
