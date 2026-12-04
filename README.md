@@ -2,6 +2,26 @@
 
 Next.js 16.5 (App Router, React 19, Cache Components, React Compiler), styled with the `apple-agent-ui` Liquid Glass skill and built to the `seo` skill (addyosmani/web-quality-skills, MIT).
 
+**Live:** https://rjportfoliov5.vercel.app
+
+## Screenshots
+
+![Home page in light mode, with the glass sidebar and the Ask box](docs/screenshots/home-light.png)
+
+The Ask box answers questions about Ralph with Gemini, grounded in the résumé data:
+
+![Ask box answering "What has he built with AI?" with thinking and tool rows](docs/screenshots/ask.png)
+
+| Dark mode | Case study |
+| --- | --- |
+| ![Home page in dark mode](docs/screenshots/home-dark.png) | ![AI video story canvas case study in dark mode](docs/screenshots/case-study-dark.png) |
+
+![Experience section with expandable roles](docs/screenshots/experience.png)
+
+| Mobile | Mobile menu |
+| --- | --- |
+| <img src="docs/screenshots/mobile-light.png" alt="Home page on a phone" width="300"> | <img src="docs/screenshots/mobile-menu-dark.png" alt="Sidebar menu open on a phone, dark mode" width="300"> |
+
 ## Run
 
 ```bash

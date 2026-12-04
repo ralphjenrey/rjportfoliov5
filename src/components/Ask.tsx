@@ -40,7 +40,7 @@ const allSkills = skills.flatMap((g) => g.items.map((s) => ({ group: g.group, sk
 const norm = (s: string) => s.toLowerCase().replace(/[^a-z0-9.+#/ ]/g, ' ')
 
 function searchProjects(q: string) {
-  const words = norm(q).split(/\s+/).filter((w) => w.length > 2 && !['what', 'has', 'him', 'his', 'with', 'the', 'show', 'built', 'work', 'does', 'any', 'and', 'for', 'about', 'tell'].includes(w))
+  const words = norm(q).split(/\s+/).filter((w) => (w.length > 2 || w === 'ai' || w === 'ui') && !['what', 'has', 'him', 'his', 'with', 'the', 'show', 'built', 'work', 'does', 'any', 'and', 'for', 'about', 'tell'].includes(w))
   return projects
     .map((p) => {
       const hay = norm([p.title, p.kind, p.client, p.summary, p.overview, ...p.stack, ...p.keywords, ...p.outcomes].join(' '))
