@@ -6,7 +6,7 @@ export const profile = {
   shortName: 'Ralph Jenrey',
   initials: 'RJ',
   role: 'Full-Stack Product & Mobile Engineer',
-  tagline: 'No stack is a blocker. I learn it, build it, and deliver it on time.',
+  tagline: 'I ship mobile and web apps to the App Store and Play Store, with payments, AI and security built in.',
   summary:
     'Full-stack product and mobile engineer who takes apps from database schema and payment webhooks all the way to App Store and Play Store release. Builds with TypeScript, React/Next.js, React Native/Expo, Flutter, Node.js/Laravel and Postgres/Supabase, with security, idempotency and rollback designed in from the start. Experienced integrating payments, messaging and AI services, and validating their output before it reaches users. Uses AI agents to speed up development, including an agent UI skill he built to ship agent interfaces faster, and reviews and tests generated code before it ships.',
   location: 'Cebu, Philippines',
@@ -129,15 +129,15 @@ export const projects: Project[] = [
     summary:
       'A Figma-like canvas for making AI videos such as AI dramas, linking storyline, image and video generation on self-hosted GPUs.',
     description:
-      'Case study: a Figma-like node canvas for AI video and AI dramas, generating images and video with MiniMax H3, LTX 3 and Wan 2.2 on Vast.ai GPUs.',
+      'Case study: a Figma-like node canvas for AI video and AI dramas, generating images and video with MiniMax H3, LTX-2.5 and Wan2.2 on Vast.ai GPUs.',
     overview:
       'A Figma-like canvas for producing AI videos such as AI dramas. Creators lay out the story as connected nodes, from storyline to generated images to generated video clips, and each step feeds the next. Generation runs on self-hosted GPUs rented through Vast.ai, and every task has an AI agent helper that works with the creator’s own model account.',
     outcomes: [
       'Built a node-based canvas where storyline, image and video steps connect, so changes flow through the whole story',
-      'Ran MiniMax H3, LTX 3 and Wan 2.2 on self-hosted Vast.ai GPUs for image and video generation',
+      'Ran MiniMax H3, LTX-2.5 and Wan2.2 on self-hosted Vast.ai GPUs for image and video generation',
       'Added an agent helper to every task that connects to the user’s own OpenAI, Claude or Gemini subscription or API key',
     ],
-    stack: ['Node-based canvas', 'Vast.ai GPUs', 'MiniMax H3', 'LTX 3', 'Wan 2.2', 'OpenAI API', 'Claude API', 'Gemini API', 'AI agents'],
+    stack: ['Node-based canvas', 'Vast.ai GPUs', 'MiniMax H3', 'LTX-2.5', 'Wan2.2', 'OpenAI API', 'Claude API', 'Gemini API', 'AI agents'],
     keywords: ['ai', 'video', 'generative', 'ai drama', 'storyboard', 'canvas', 'figma', 'node', 'gpu', 'vast.ai', 'minimax', 'ltx', 'wan', 'agent', 'agents', 'openai', 'claude', 'gemini', 'image generation'],
   },
   {
@@ -237,7 +237,7 @@ export const experience: Role[] = [
     id: 'niru',
     title: 'Automation Engineer (Part-time)',
     org: 'Niru Commerce',
-    meta: 'Part-time · Web scraping, browser automation, WhatsApp',
+    meta: 'Part-time, alongside KUROFUNE · Web scraping, browser automation, WhatsApp',
     dates: 'August 2026 – December 2026',
     start: '2026-08',
     end: '2026-12',
@@ -288,12 +288,9 @@ export const experience: Role[] = [
     start: '2023-12',
     end: '2026-01',
     points: [
-      'Delivered 20+ custom software projects, including 15+ university thesis systems and 5+ for local businesses.',
-      'Chose the stack that fit each project: Express, NestJS, Django, Flask, .NET Core, CodeIgniter, vanilla PHP, Angular and native Java for Android.',
-      'Built a Figma-like canvas for AI videos and AI dramas that connects storyline, image and video generation, running MiniMax H3, LTX 3 and Wan 2.2 on self-hosted Vast.ai GPUs.',
-      'Gave each canvas task an agent helper that connects to the user’s own OpenAI, Claude or Gemini subscription or API key.',
-      'Built a streaming website that aggregates content from multiple sources, with scrapers that hold up against strong anti-bot protection.',
-      'Built backend services on MongoDB and Firebase that supported over 3,000 concurrent users.',
+      'Delivered 20+ custom projects (15+ university thesis systems, 5+ for local businesses), choosing the stack that fit each one across Node.js, Python, PHP, .NET, Angular and Android.',
+      'AI video canvas: built a Figma-like canvas for AI videos and AI dramas that links storyline, image and video generation, running MiniMax H3, LTX-2.5 and Wan2.2 on self-hosted Vast.ai GPUs, with an agent helper on each task that works with the user’s own OpenAI, Claude or Gemini subscription or API key.',
+      'High-concurrency backend: built MongoDB and Firebase backend services that supported over 3,000 concurrent users.',
       'Added Jest and Playwright tests and CI/CD pipelines so releases were repeatable and low-risk.',
     ],
     projects: ['ai-video-story-canvas'],
@@ -316,14 +313,9 @@ export const experience: Role[] = [
 ]
 
 export const skills: { group: string; items: string[] }[] = [
-  { group: 'Web', items: ['TypeScript', 'JavaScript (ES6+)', 'React', 'Next.js', 'Node.js', 'PHP/Laravel', 'Tailwind CSS'] },
-  { group: 'Mobile', items: ['React Native', 'Expo (EAS Build & OTA)', 'Flutter', 'Offline-first design', 'Push notifications', 'Store releases'] },
-  { group: 'Data', items: ['PostgreSQL', 'Supabase (Auth, RLS, Edge Functions)', 'MongoDB', 'Firebase', 'MySQL'] },
-  { group: 'Infrastructure & delivery', items: ['Docker', 'AWS', 'Ubuntu', 'Nginx', 'Load balancing', 'GitHub Actions CI/CD', 'Scheduled backups', 'Monitoring', 'Audit logging', 'Vercel'] },
-  { group: 'Testing', items: ['Jest', 'React Testing Library', 'Playwright'] },
-  { group: 'AI', items: ['Gemini API', 'OpenAI API', 'Claude API', 'AI agents', 'Object detection', 'AWS Rekognition', 'Self-hosted GPU inference (Vast.ai)', 'MiniMax H3', 'LTX 3', 'Wan 2.2', 'Web scraping', 'Browser automation'] },
-  { group: 'Integrations', items: ['Stripe', 'PayPal', 'PayMongo', 'HitPay', 'Paystack', 'Twilio', 'Odoo', 'WhatsApp', 'Google Sheets'] },
-  { group: 'Also used', items: ['NestJS', 'Express', 'Django', 'Flask', '.NET Core & Framework', 'CodeIgniter', 'Vanilla PHP', 'Angular & AngularJS', 'Native Java (Android)', 'GraphQL'] },
+  { group: 'Core', items: ['TypeScript', 'React', 'Next.js', 'React Native', 'Expo (EAS Build & OTA)', 'Flutter', 'Node.js', 'Supabase', 'PostgreSQL', 'GitHub Actions CI/CD', 'AI integration (Gemini, OpenAI, Claude)'] },
+  { group: 'Also worked with', items: ['PHP/Laravel', 'MongoDB', 'Firebase', 'Docker', 'AWS', 'Nginx', 'Jest', 'Playwright', 'PayMongo', 'HitPay', 'Twilio', 'Odoo', 'AWS Rekognition', 'Web scraping', 'Browser automation', 'Self-hosted GPU inference (Vast.ai)'] },
+  { group: 'Familiar with', items: ['.NET', 'Angular', 'Django', 'Flask', 'NestJS'] },
 ]
 
 export const getProject = (slug: string) => projects.find((p) => p.slug === slug)

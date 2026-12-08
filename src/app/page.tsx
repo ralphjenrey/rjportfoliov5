@@ -15,7 +15,7 @@ export default function Home() {
         <p className="eyebrow">Application Engineer at KUROFUNE · {profile.location}</p>
         <h1>{profile.name}</h1>
         <p className="role">{profile.role}</p>
-        <p className="hero-tag">{profile.tagline} From database schema and payment webhooks to App Store and Play Store release.</p>
+        <p className="hero-tag">{profile.tagline}</p>
         <div className="cta">
           <Link className="btn btn-primary press" href="/work">See my work<Icon name="chevron-right" /></Link>
           <a className="btn btn-tinted press" href={`mailto:${profile.email}`}><Icon name="mail" />Email me</a>
@@ -52,6 +52,7 @@ export default function Home() {
 
       <section className="section" id="experience" aria-labelledby="exp-h">
         <div className="section-head"><h2 id="exp-h">Experience</h2></div>
+        <p className="lede">The freelance and part-time roles were concurrent client engagements, so some dates overlap.</p>
         <div className="roles glass">
           {experience.map((r, i) => (
             <details key={r.id} className="role" open={i === 0}>

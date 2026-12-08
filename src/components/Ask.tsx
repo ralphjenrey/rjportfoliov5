@@ -91,7 +91,7 @@ function plan(raw: string): Plan {
 
   const matchedSkills = allSkills.filter(({ skill }) => {
     const base = skill.toLowerCase().split(/[ (]/)[0]
-    return base.length > 1 && q.includes(base)
+    return base.length > 1 && new RegExp(`(^|[^a-z0-9])${base.replace(/[.*+?^${}()|[\]\\]/g, '\\$&')}($|[^a-z0-9])`).test(q)
   })
   const matchedProjects = searchProjects(q)
 
@@ -124,7 +124,7 @@ function plan(raw: string): Plan {
     return {
       thought: 'Give the core stack first, then the breadth.',
       tools: [{ icon: 'wrench', label: 'Checking skills', detail: skills.map((g) => `${g.group}: ${g.items.length}`).join('\n') }],
-      answer: 'His core stack is TypeScript, React/Next.js, React Native/Expo, Flutter, Node.js/Laravel and Postgres/Supabase. He ships with Docker, AWS, Nginx and GitHub Actions, tests with Jest and Playwright, and has integrated Stripe, PayMongo, HitPay, Twilio and Odoo. On the AI side he works with Gemini, OpenAI and Claude, AWS Rekognition, and self-hosted video models on Vast.ai GPUs.',
+      answer: 'His core stack is TypeScript, React/Next.js, React Native/Expo, Flutter, Node.js/Laravel and Postgres/Supabase. He ships with Docker, AWS, Nginx and GitHub Actions, tests with Jest and Playwright, and has integrated PayMongo, HitPay, Twilio and Odoo. On the AI side he works with Gemini, OpenAI and Claude, AWS Rekognition, and self-hosted video models on Vast.ai GPUs.',
       links: [{ href: '/#skills', label: 'All skills' }],
     }
   }
