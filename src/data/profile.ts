@@ -5,10 +5,10 @@ export const profile = {
   name: 'Ralph Jenrey Loquellano',
   shortName: 'Ralph Jenrey',
   initials: 'RJ',
-  role: 'Full-Stack Product & Mobile Engineer',
-  tagline: 'I ship mobile and web apps to the App Store and Play Store, with payments, AI and security built in.',
+  role: 'Full-Stack & Mobile Engineer',
+  tagline: 'I ship web, iOS, and Android products with secure payments, tested APIs, and reliable releases.',
   summary:
-    'Full-stack product and mobile engineer who takes apps from database schema and payment webhooks all the way to App Store and Play Store release. Builds with TypeScript, React/Next.js, React Native/Expo, Flutter, Node.js/Laravel and Postgres/Supabase, with security, idempotency and rollback designed in from the start. Experienced integrating payments, messaging and AI services, and validating their output before it reaches users. Uses AI agents to speed up development, including an agent UI skill he built to ship agent interfaces faster, and reviews and tests generated code before it ships.',
+    'Full-stack and mobile engineer who owns delivery across web, iOS, and Android, from architecture and API design to app store releases and production support. Builds with TypeScript, React, Next.js, React Native, Flutter, Node.js, Laravel, and PostgreSQL. Built backend services that supported more than 3,000 concurrent users and shipped payment integrations with verified webhooks and idempotent updates. Uses automated tests, CI/CD, and rollback workflows to release safely.',
   location: 'Cebu, Philippines',
   email: 'loquellanoralphjenrey@gmail.com',
   phone: '+639057331813',
@@ -51,6 +51,7 @@ export type Project = {
   outcomes: string[]
   stack: string[]
   keywords: string[]
+  demo?: 'warehouse-stream'
 }
 
 export const projects: Project[] = [
@@ -98,6 +99,23 @@ export const projects: Project[] = [
     ],
     stack: ['Flutter', 'React.js', 'Gemini API', 'Twilio', 'Odoo', 'Docker', 'Nginx', 'Ubuntu', 'GitHub Actions'],
     keywords: ['flutter', 'react', 'ai', 'gemini', 'object detection', 'computer vision', 'volume', 'price estimate', 'quote', 'twilio', 'odoo', 'payments', 'docker', 'nginx', 'devops', 'ci/cd', 'logistics', 'europe', 'mobile'],
+  },
+  {
+    slug: 'warehouse-demo',
+    title: 'Harbor Logistics warehouse',
+    kind: 'Warehouse management',
+    client: 'Harbor Logistics Suite demo',
+    period: '',
+    summary: 'A Laravel and React warehouse management preview for browsing inventory and searching shipment records.',
+    description: 'Explore the warehouse module of Harbor Logistics Suite, a Laravel and React demo with inventory lists, shipment search and receiving records.',
+    overview: 'The warehouse module brings inventory, shipment records and receiving information into one place. The preview uses fictional records and is designed for read-only browsing and search.',
+    outcomes: [
+      'Browse warehouse inventory and filter shipment records',
+      'Review receiving information associated with a shipment',
+    ],
+    stack: ['Laravel', 'React', 'MongoDB', 'Docker'],
+    keywords: ['warehouse', 'logistics', 'inventory', 'shipments', 'laravel', 'react', 'mongodb', 'docker'],
+    demo: 'warehouse-stream',
   },
   {
     slug: 'ez-party',

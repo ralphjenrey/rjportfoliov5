@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Website previews</title>
+  <link rel="stylesheet" href="/viewer/viewer.css">
+  <script src="/viewer/viewer.js" type="module"></script>
+</head>
+<body>
+  <main id="demo">
+    <header>
+      <div>
+        <h1 id="site-title">Website previews</h1>
+      </div>
+      <div class="presence" role="status" aria-live="polite" aria-atomic="true">
+        <strong id="count">Checking viewer count…</strong>
+        <span id="availability"></span>
+      </div>
+    </header>
+    <div class="actions">
+      <label id="site-picker" hidden>Website <select id="site"></select></label>
+      <button id="join" type="button" disabled>Try demo</button>
+      <button id="leave" type="button" hidden>Leave demo</button>
+      <span id="session-status" role="status"></span>
+    </div>
+    <div id="screen" role="region" aria-label="Interactive website display" hidden></div>
+  </main>
+</body>
+</html>

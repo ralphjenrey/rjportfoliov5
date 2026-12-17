@@ -1,0 +1,19 @@
+[Unit]
+Description=Interactive website streaming
+After=docker.service
+Requires=docker.service
+
+[Service]
+User=site-stream
+SupplementaryGroups=docker
+WorkingDirectory=/opt/site-stream
+EnvironmentFile=/etc/site-stream/manager.env
+ExecStart=/opt/site-stream/.venv/bin/python /opt/site-stream/manager.py
+StateDirectory=site-stream
+StateDirectoryMode=0700
+NoNewPrivileges=true
+PrivateTmp=true
+Restart=on-failure
+
+[Install]
+WantedBy=multi-user.target

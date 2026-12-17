@@ -13,6 +13,7 @@ const eslintConfig = defineConfig([
     "build/**",
     "next-env.d.ts",
     ".claude/**",
+    "deploy/site-stream/web/assets/viewer.js",
   ]),
 ]);
 

@@ -63,7 +63,7 @@ export function Shell({ children }: { children: ReactNode }) {
             <span className="avatar" aria-hidden="true">{profile.initials}</span>
             <span className="me-text">
               <strong>{profile.shortName}</strong>
-              <span>Product & mobile engineer</span>
+              <span>{profile.role}</span>
             </span>
           </Link>
 

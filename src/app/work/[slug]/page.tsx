@@ -1,6 +1,7 @@
 import type { Metadata } from 'next'
 import Link from 'next/link'
 import { notFound } from 'next/navigation'
+import { Suspense } from 'react'
 import { Footer } from '@/components/Footer'
 import { Icon } from '@/components/Icon'
 import { JsonLd } from '@/components/JsonLd'
@@ -27,7 +28,35 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   }
 }
 
-export default async function ProjectPage({ params }: Props) {
+function ProjectBreadcrumbs({ title }: { title?: string }) {
+  return (
+    <nav className="crumbs" aria-label="Breadcrumb">
+      <Link href="/">Home</Link><Icon name="chevron-right" />
+      <Link href="/work">Work</Link>
+      {title && <><Icon name="chevron-right" /><span aria-current="page">{title}</span></>}
+    </nav>
+  )
+}
+
+export default function ProjectPage({ params }: Props) {
+  return (
+    <article className="col">
+      <Suspense fallback={
+        <>
+          <ProjectBreadcrumbs />
+          <div className="hero" style={{ paddingTop: 28 }}>
+            <p className="hero-tag" role="status">Loading case study…</p>
+          </div>
+        </>
+      }>
+        <ProjectContent params={params} />
+      </Suspense>
+      <Footer />
+    </article>
+  )
+}
+
+async function ProjectContent({ params }: Props) {
   const { slug } = await params
   const p = getProject(slug)
   if (!p) notFound()
@@ -36,20 +65,26 @@ export default async function ProjectPage({ params }: Props) {
   const prev = projects[(i - 1 + projects.length) % projects.length]
   const next = projects[(i + 1) % projects.length]
   const role = experience.find((r) => r.projects?.includes(p.slug))
+  const streamUrl = p.demo === 'warehouse-stream' ? process.env.WAREHOUSE_STREAM_URL : undefined
 
   return (
-    <article className="col">
+    <>
       <JsonLd data={projectGraph(p)} />
-      <nav className="crumbs" aria-label="Breadcrumb">
-        <Link href="/">Home</Link><Icon name="chevron-right" />
-        <Link href="/work">Work</Link><Icon name="chevron-right" />
-        <span aria-current="page">{p.title}</span>
-      </nav>
+      <ProjectBreadcrumbs title={p.title} />
 
       <header className="hero" style={{ paddingTop: 28 }}>
         <p className="eyebrow">{p.kind}</p>
         <h1>{p.title}</h1>
         <p className="hero-tag">{p.summary}</p>
+        {p.demo === 'warehouse-stream' && (
+          streamUrl ? (
+            <div className="cta">
+              <a className="btn btn-primary press" href={streamUrl}>
+                <Icon name="link" /> Open streamed demo
+              </a>
+            </div>
+          ) : <p className="lede">The streamed demo is currently unavailable.</p>
+        )}
       </header>
 
       <dl className="facts glass">
@@ -94,7 +129,6 @@ export default async function ProjectPage({ params }: Props) {
         </div>
       </section>
 
-      <Footer />
-    </article>
+    </>
   )
 }

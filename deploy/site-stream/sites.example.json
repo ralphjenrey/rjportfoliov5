@@ -1,0 +1,12 @@
+[
+  {
+    "id": "website",
+    "title": "Example website",
+    "url": "https://example.com/"
+  },
+  {
+    "id": "warehouse",
+    "title": "Harbor Logistics warehouse",
+    "mode": "warehouse"
+  }
+]

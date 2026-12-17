@@ -1,0 +1,13 @@
+{
+  "name": "warehouse-stream-viewer",
+  "private": true,
+  "scripts": {
+    "build": "esbuild viewer.js --bundle --format=esm --outfile=assets/viewer.js"
+  },
+  "dependencies": {
+    "@novnc/novnc": "1.7.0"
+  },
+  "devDependencies": {
+    "esbuild": "0.25.12"
+  }
+}

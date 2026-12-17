@@ -14,6 +14,6 @@ export const siteUrl = resolveSiteUrl()
 export const siteName = profile.name
 export const siteTitle = `${profile.name} · ${profile.role}`
 export const siteDescription =
-  'Ralph Jenrey Loquellano is a full-stack product and mobile engineer building with TypeScript, Next.js, React Native, Flutter and Supabase, from schema to store release.'
+  'Ralph Jenrey Loquellano is a full-stack and mobile engineer building and shipping web, iOS, and Android products from architecture to production.'
 
 export const abs = (path = '/') => new URL(path, siteUrl).toString()

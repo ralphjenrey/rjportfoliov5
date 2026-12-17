@@ -1,0 +1,28 @@
+services:
+  app:
+    environment:
+      APP_URL: http://warehouse-app
+      ASSET_URL: http://warehouse-app
+      APP_DEBUG: "false"
+      MASTER_SECRET_PASS: ""
+      RECAPTCHA_V2_SITE_KEY: ""
+      RECAPTCHA_V2_SECRET_KEY: ""
+      RECAPTCHA_V3_SITE_KEY: ""
+      RECAPTCHA_V3_SECRET_KEY: ""
+      DEMO_ACCOUNTS_ENABLED: "false"
+      WAREHOUSE_STREAM_ENABLED: "true"
+    ports: !reset []
+    networks:
+      default:
+      slot1: { aliases: [warehouse-app] }
+      slot2: { aliases: [warehouse-app] }
+      slot3: { aliases: [warehouse-app] }
+      slot4: { aliases: [warehouse-app] }
+      slot5: { aliases: [warehouse-app] }
+
+networks:
+  slot1: { external: true, name: site-stream-1 }
+  slot2: { external: true, name: site-stream-2 }
+  slot3: { external: true, name: site-stream-3 }
+  slot4: { external: true, name: site-stream-4 }
+  slot5: { external: true, name: site-stream-5 }

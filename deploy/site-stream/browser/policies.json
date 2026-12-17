@@ -1,0 +1,9 @@
+{
+  "DeveloperToolsAvailability": 2,
+  "DownloadRestrictions": 3,
+  "DefaultClipboardSetting": 2,
+  "DefaultPopupsSetting": 2,
+  "ExtensionInstallBlocklist": ["*"],
+  "QuicAllowed": false,
+  "WebRtcIPHandling": "disable_non_proxied_udp"
+}
